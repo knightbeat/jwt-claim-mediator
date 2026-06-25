@@ -16,9 +16,9 @@ Output JAR:
 
 ------------------------------------------------------------
 
-DEPLOY TO WSO2 API MANAGER
+ADD THE CLASS-MEDIATOR TO WSO2 API MANAGER
 
-1. Copy JAR to libs folder:
+Copy JAR to libs folder:
 
 `<APIM_HOME>/repository/components/lib/`
 
@@ -28,7 +28,18 @@ Example:
 
 ------------------------------------------------------------
 
-2. Restart API Manager:
+ENABLE OUTBOUND AUTH HEADER
+
+Edit the :`$APIM_HOME/repository/conf/deplyment.toml` file and modify the following.
+
+```toml
+[apim.oauth_config]
+enable_outbound_auth_header = true
+```
+
+------------------------------------------------------------
+
+RESTART API MANAGER:
 
 `sh api-manager.sh`
 
@@ -70,4 +81,3 @@ NOTES
 
 - JAR must be placed in repository/components/lib
 - Server restart is required after deployment
-- Java package name must match XML class name
