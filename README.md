@@ -1,5 +1,7 @@
 JWT Claim Class Mediator
 
+[This extention applies to WSO2 API Manager and WSO2 Integrator runtimes that use Synapse as the internal mediation engine. The following instructions describe how this is being typically used with WSO2 API Manager]
+
 This project provides a custom WSO2 Class Mediator to extract JWT claims from the incoming Authorization header and expose them as Synapse message context properties.
 
 ------------------------------------------------------------
